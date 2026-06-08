@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const Preloader = () => {
@@ -26,8 +26,6 @@ const Preloader = () => {
 
           {/* Logo */}
           <motion.div
-            exit={{ opacity: 0, scale: 0.9, y: -30 }}
-            transition={{ duration: 0.5, ease: 'easeOut' }}
             className="relative z-10 flex flex-col items-center"
           >
             <motion.h1

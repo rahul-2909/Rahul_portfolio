@@ -1,4 +1,4 @@
-import React from 'react';
+
 
 const projects = [
     {
@@ -29,7 +29,7 @@ const projects = [
 
 const Project = () => {
     return (
-        <section id="projects" className="bg-white pt-24 pb-32 px-6 md:px-12 w-full overflow-hidden bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:80px_80px]">
+        <section id="projects" className="bg-white pt-24 pb-24 px-6 md:px-12 w-full overflow-hidden bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:80px_80px] scroll-mt-24">
             <div className="max-w-7xl mx-auto">
                 <div data-aos="fade-up" className="mb-14 text-center">
                     <p className="inline-block rounded-full border border-black/10 px-5 py-1.5 text-sm font-bold text-gray-600 shadow-sm bg-white">
@@ -58,7 +58,7 @@ const Project = () => {
                                     {project.category}
                                 </span>
                                 <span className="text-xs font-semibold uppercase tracking-[0.3em] text-black/40">
-                                    {project.year}
+                                    {project.status}
                                 </span>
                             </div>
 

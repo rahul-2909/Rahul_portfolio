@@ -1,4 +1,4 @@
-import React from "react";
+
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 
 import {
@@ -47,7 +47,7 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="bg-white pt-24 pb-32 px-6 md:px-12 w-full overflow-hidden bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:80px_80px]"
+      className="bg-white pt-24 pb-24 px-6 md:px-12 w-full overflow-hidden bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:80px_80px] scroll-mt-24"
     >
       <div className="max-w-7xl mx-auto">
 

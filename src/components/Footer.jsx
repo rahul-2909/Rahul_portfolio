@@ -1,4 +1,4 @@
-import React from 'react';
+
 
 import reactImage from '../assets/about/react.png';
 import nodeImage from '../assets/about/node.png';
@@ -26,7 +26,7 @@ const Footer = () => {
   };
 
   return (
-    <footer className="relative bg-white pt-28 pb-12 px-6 md:px-12 w-full overflow-hidden bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:80px_80px]">
+    <footer className="relative bg-white w-full overflow-hidden bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:80px_80px]">
 
       {/* Background Blur */}
       <div className="absolute top-20 right-10 h-72 w-72 rounded-full bg-[#ff2a2a]/10 blur-3xl" />

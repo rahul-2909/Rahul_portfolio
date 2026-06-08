@@ -1,4 +1,4 @@
-import React from 'react';
+
 
 import stackImage from '../assets/hero video/image.png';
 
@@ -30,9 +30,9 @@ const About = () => {
   return (
     <section
       id="about"
-      className="overflow-hidden bg-white pb-32 px-6 md:px-12 bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:80px_80px] scroll-mt-24"
+      className="overflow-hidden bg-white pt-24 pb-24 px-6 md:px-12 bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:80px_80px] scroll-mt-24"
     >
-      <div className="max-w-7xl ">
+      <div className="max-w-7xl mx-auto">
 
         {/* Heading */}
         <div
